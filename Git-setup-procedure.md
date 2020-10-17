@@ -8,3 +8,6 @@
 8. git commit -m "..."
 9. git push and follow prompt
 
+Pull in latest updates from other branch (e.g.)
+- git pull origin results-page-header
+
